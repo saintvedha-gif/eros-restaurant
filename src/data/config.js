@@ -14,13 +14,12 @@ export const RESTAURANT_CONFIG = {
   whatsappNumber: 'WHATSAPP_NUMBER',
 
   // ⚠️ PLACEHOLDER
-  phone: 'RESTAURANT_PHONE',
-
+  phone: '3161551713',
   // ⚠️ PLACEHOLDER
-  address: 'RESTAURANT_ADDRESS',
+  address: 'Av. 4 #7a-96, Barrio Chapinero, Cúcuta, Norte de Santander',
 
   // ⚠️ PLACEHOLDER — usado para el botón "Cómo llegar"
-  googleMapsUrl: 'GOOGLE_MAPS_URL',
+  googleMapsUrl: 'https://www.google.com/maps/place/Eros+Restaurant/@7.9121737,-72.5183797,16.75z/data=!4m6!3m5!1s0x8e664500027db0a7:0x9396b8907d627f6a!8m2!3d7.9124828!4d-72.5162493!16s%2Fg%2F11x00vg_sp?entry=ttu&g_ep=EgoyMDI2MDgxOS4wIKXMDSoASAFQAw%3D%3D',
 
   // ⚠️ PLACEHOLDER — coordenadas para embed de mapa (si se agrega después)
   coordinates: { lat: 0, lng: 0 },

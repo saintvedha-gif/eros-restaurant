@@ -91,7 +91,7 @@ export default function Contact() {
             <div className="flex h-full min-h-[280px] flex-col items-center justify-center gap-2 p-8 text-center">
               <MapPin className="text-cream/20" size={36} />
               <p className="text-sm text-cream/40">
-                Mapa pendiente — reemplazar con la ubicación real
+                Mapa
                 <br />
                 (
                 <span className="price-tag text-cream/50">
