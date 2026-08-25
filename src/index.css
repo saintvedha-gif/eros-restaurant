@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700;9..144,900&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  /* ---- Paleta: hermana del logo (rojo profundo + dorado) ---- */
+  --color-void: #140d0a;         /* negro cálido, fondo base */
+  --color-wine: #7a1b22;         /* rojo vino profundo, acento principal */
+  --color-wine-bright: #a12128;  /* rojo más vivo, hovers/CTAs secundarios */
+  --color-gold: #c9a15e;         /* dorado apagado, acentos y precios */
+  --color-gold-bright: #e0bd7e;  /* dorado claro, hover sobre oscuro */
+  --color-cream: #f5ede1;        /* texto cálido sobre fondo oscuro */
+  --color-ember: #cc5b2e;        /* ámbar-ceniza, estado abierto/CTA */
+  --color-ink: #1f1512;          /* superficies elevadas sobre el void */
+
+  --font-display: 'Fraunces', serif;
+  --font-body: 'Manrope', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-void);
+  color: var(--color-cream);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Foco visible accesible, sobre fondo oscuro */
+:focus-visible {
+  outline: 2px solid var(--color-gold-bright);
+  outline-offset: 2px;
+}
+
+/* ---- Firma visual: estética de "ticket/comanda" ---- */
+.ticket-edge {
+  background-image: repeating-linear-gradient(
+    to right,
+    var(--color-gold) 0,
+    var(--color-gold) 6px,
+    transparent 6px,
+    transparent 14px
+  );
+  background-size: 14px 1.5px;
+  background-repeat: repeat-x;
+  background-position: top;
+  opacity: 0.5;
+}
+
+.price-tag {
+  font-family: var(--font-mono);
+  letter-spacing: -0.01em;
+}
+
+/* Scrollbar sutil para el drawer del carrito */
+.slim-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.slim-scroll::-webkit-scrollbar-thumb {
+  background-color: color-mix(in srgb, var(--color-gold) 40%, transparent);
+  border-radius: 999px;
+}
